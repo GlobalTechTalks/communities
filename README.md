@@ -77,8 +77,9 @@ List of the amazing Communities groups in India
 
 ## :round_pushpin: Pune
 ## Open Communities
-| Community Name | website | Type of Community  | Communication Channel | Social Media Link |
-| ------ | ------ | ------ | ------ | ------ |
+| Community Name       | Website                               | Type of Community | Communication Channel                          | Social Media Link                                      |
+|---------------------|----------------------------------------|-------------------|-----------------------------------------------|--------------------------------------------------------|
+| Club TechThrusters  | [Techthrusters](https://techthrusters.org) | Developer         | [Discord](https://discord.gg/fFsuXsfbd)        | [@clubtechthrusters](https://instagram.com/clubtechthrusters) |
 
 ## College Societies
 | Community Name | College Name | website | Type of Community  | Communication Channel | Social Media Link |
